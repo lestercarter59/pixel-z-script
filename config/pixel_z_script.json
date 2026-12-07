@@ -1,0 +1,7 @@
+{
+  "package": "pixel-z-script",
+  "target": "Pixel Z",
+  "version": "v2.3.3",
+  "arch": "x86_64",
+  "salt": "3ec36e"
+}
